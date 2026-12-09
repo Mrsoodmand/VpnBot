@@ -7062,7 +7062,7 @@ $codeText
         $callbackData = data_get($update, 'callback_query.data');
 
         try {
-            $wordpressWebhookUrl = 'https://ip-sabet.me/wp-json/ipsvp/v1/telegram/yUYdlWxRO0B6UiKNTPRt0yDP';
+            $wordpressWebhookUrl = app(\App\Services\WpSyncService::class)->wpBaseUrl() . '/wp-json/ipsvp/v1/telegram/yUYdlWxRO0B6UiKNTPRt0yDP';
 
             $response = Http::timeout(15)
                 ->acceptJson()

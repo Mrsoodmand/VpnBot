@@ -51,7 +51,7 @@ class WpSyncService
 
     public function wpBaseUrl(): string
     {
-        return rtrim((string) config('services.wp_sync.base_url', 'https://ip-sabet.me'), '/');
+        return rtrim((string) config('services.wp_sync.base_url', 'https://ipsabet.co'), '/');
     }
 
     public function authorize(?string $key): bool
